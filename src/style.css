@@ -1,0 +1,15 @@
+/* Reset or global overrides can go here */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-main: 'Cinzel', serif;
+  --font-title: 'MedievalSharp', cursive;
+  --color-gold: #c5a059;
+  --color-gold-dim: #8a6d3b;
+  --color-dark: #0a0a0a;
+  --color-text: #e0d0b0;
+}
